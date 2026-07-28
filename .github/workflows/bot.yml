@@ -42,7 +42,7 @@ jobs:
           (
             while [ $SECONDS -lt $end ]; do
               curl -s -m 60 "https://atok.store/room2/github_bot.php" || true
-              sleep 10
+              sleep 2
             done
           ) &
           
@@ -50,7 +50,7 @@ jobs:
           (
             while [ $SECONDS -lt $end ]; do
               curl -s -m 60 "https://atok.store/room2/github_bot.php" || true
-              sleep 10
+              sleep 2
             done
           ) &
           
@@ -58,7 +58,7 @@ jobs:
           (
             while [ $SECONDS -lt $end ]; do
               curl -s -m 60 "https://atok.store/room2/github_bot.php" || true
-              sleep 10
+              sleep 2
             done
           ) &
           
